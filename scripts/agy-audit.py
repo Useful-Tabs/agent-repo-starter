@@ -177,9 +177,11 @@ def audit_target(target: Path, *, is_global: bool = False) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate Antigravity customizations.")
-    parser.add_argument("paths", nargs="*", default=["."], help="Repository paths to audit.")
+    parser.add_argument("paths", nargs="*", help="Repository paths to audit (defaults to '.' unless --global-config is set).")
     parser.add_argument("--global-config", action="store_true", help="Also audit ~/.gemini/config.")
     args = parser.parse_args()
+    if not args.paths and not args.global_config:
+        args.paths = ["."]
 
     failed = 0
     if args.global_config:

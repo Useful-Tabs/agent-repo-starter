@@ -1,7 +1,9 @@
 # Engineering instructions
 
-The shared entry point for every coding agent working here (Claude Code, Codex, Grok Build and
-others). Agent-specific files only add what applies to that agent alone.
+The shared entry point for every coding agent working here (**Claude Code, Antigravity/Gemini,
+OpenAI Codex, xAI Grok Build, and GitHub Copilot**). All five providers are equal first-class
+peers with identical permissions and capabilities — no provider is another provider's boss.
+Agent-specific files only add what applies to that agent alone.
 
 Before work, read this file, `README.md` and `docs/engineering/RULEBOOK.md`, and check `git status`.
 Shared procedures are in `.agents/skills/`.
