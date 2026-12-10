@@ -13,9 +13,11 @@ agent-specific file a thin overlay on it.
 | --- | --- |
 | `AGENTS.md` | The one shared entry point. Every rule that applies to all agents lives here |
 | `CLAUDE.md` | Claude Code overlay. It imports `AGENTS.md` and adds only what is Claude-specific |
+| `GEMINI.md` | Antigravity / Gemini overlay. Thin Antigravity-specific deltas only (auto-loads alongside `AGENTS.md`) |
 | `.codex/AGENTS.override.md` | Codex overlay |
 | `.grok/rules/project.md` | Grok Build overlay |
 | `.agents/skills/` | Shared procedures, one `SKILL.md` each. Never copied into one agent's own folder |
+| `.agents/hooks.json` | Antigravity lifecycle hooks (e.g. secret-file and force-push guards) |
 | `docs/engineering/RULEBOOK.md` | Seven numbered rules |
 | `docs/engineering/RULEBOOK_MAPPING.md` | Where each rule is enforced, and which are guidance only |
 | `docs/adr/` | Decision records, starting with "record decisions" |
